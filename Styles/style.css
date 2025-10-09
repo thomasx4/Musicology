@@ -250,3 +250,9 @@ body {
     font-family: 'Montserrat', sans-serif;
     font-weight: lighter;
 }
+
+@media screen and (max-width: 768px) {
+    .info a {
+        background-color: rgb(255, 0, 0);
+    }
+}
